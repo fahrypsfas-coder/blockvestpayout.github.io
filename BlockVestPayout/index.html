@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlockVesting Payout | Rebate & Trading Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --gold: #D4AF37; --discord-dark: #36393f; --discord-sidebar: #2f3136; }
+        html { scroll-behavior: smooth; }
+        .bg-gold { background-color: var(--gold); }
+        .text-gold { color: var(--gold); }
+        .card-hover:hover { border-color: var(--gold); transform: translateY(-5px); transition: all 0.3s ease; cursor: pointer; }
+        
+        /* Animasi Leaderboard */
+        @keyframes slide { from { transform: translateX(100%); } to { transform: translateX(-100%); } }
+        .animate-scroll { display: inline-block; white-space: nowrap; animation: slide 25s linear infinite; }
+
+        /* Discord Style UI */
+        .discord-mockup { background: var(--discord-dark); border-radius: 12px; overflow: hidden; display: flex; border: 1px solid #444; }
+        .discord-sidebar { background: var(--discord-sidebar); width: 200px; padding: 15px; flex-shrink: 0; }
+        .channel-item { color: #8e9297; display: flex; items-center: center; margin-bottom: 8px; font-size: 0.85rem; }
+        .channel-item i { margin-right: 8px; }
+        .channel-active { color: #fff; background: #393c43; border-radius: 4px; padding: 2px 8px; }
+        
+        .btn-whatsapp { position: fixed; bottom: 20px; right: 20px; z-index: 1000; }
+    </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+    <nav class="bg-black border-b border-gray-800 sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gold italic">BlockVesting <span class="text-white">Payout</span></div>
+            <div class="hidden lg:flex space-x-6 text-xs font-semibold uppercase items-center">
+                <a href="#home" class="hover:text-gold transition nav-home">Home</a>
+                <a href="#broker" class="hover:text-gold transition nav-forex">Forex</a>
+                <a href="#crypto" class="hover:text-gold transition nav-crypto">Crypto</a>
+                <a href="#benefit" class="hover:text-gold transition nav-benefit">Benefits</a>
+                <a href="#leaderboard" class="hover:text-gold transition nav-leader">Leaderboard</a>
+                <a href="#tools" class="hover:text-gold transition nav-tools">Tools</a>
+                
+                <button onclick="switchLang('id')" class="ml-4 hover:scale-110 transition">🇮🇩 ID</button>
+                <button onclick="switchLang('en')" class="ml-2 hover:scale-110 transition">🇺🇸 EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="py-24 bg-gradient-to-b from-black to-blue-900 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-6" id="hero-title">Trading Lebih Untung – <span class="text-gold">Rebate Hingga 90%</span></h1>
+        <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8" id="hero-desc">
+            Platform rebate forex & crypto terpercaya dengan sistem payout otomatis dan komunitas edukasi eksklusif.
+        </p>
+        <div class="flex justify-center space-x-4">
+            <a href="#broker" class="bg-gold hover:bg-yellow-600 text-black font-bold py-3 px-10 rounded-full transition shadow-lg" id="btn-start">Mulai Sekarang</a>
+        </div>
+    </section>
+
+    <section id="broker" class="py-20 bg-gray-900 px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gold" id="title-forex">BROKER FOREX PARTNER</h2>
+            <p class="text-center text-gray-400 mb-12 italic text-sm" id="desc-forex">Klik kartu broker untuk mendaftar langsung di bawah jaringan rebate kami.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div onclick="window.open('https://www.markets4you.online/?affid=y78vuh8')" class="bg-black p-6 rounded-xl border border-gray-800 text-center card-hover transition">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Placeholder_view_vector.svg" class="h-10 mx-auto mb-4 opacity-50" alt="Markets4you">
+                    <h4 class="text-xl font-bold mb-2">Markets4you</h4>
+                    <p class="text-xs text-gold mb-4 uppercase font-bold">Payout: High Rebate</p>
+                    <span class="inline-block bg-blue-700 text-white px-4 py-2 rounded text-sm font-bold w-full">Daftar Sekarang</span>
+                </div>
+
+                <div onclick="window.open('(slot-link-exness)')" class="bg-black p-6 rounded-xl border border-gray-800 text-center card-hover transition">
+                    <h4 class="text-xl font-bold mb-2">Exness</h4>
+                    <p class="text-xs text-gold mb-4 uppercase font-bold">Auto Payout</p>
+                    <span class="inline-block bg-blue-700 text-white px-4 py-2 rounded text-sm font-bold w-full">Daftar Sekarang</span>
+                </div>
+
+                <div onclick="window.open('https://hfmtrade-ind.com/?refid=30453980')" class="bg-black p-6 rounded-xl border border-gray-800 text-center card-hover transition">
+                    <h4 class="text-xl font-bold mb-2">HFM</h4>
+                    <p class="text-xs text-gold mb-4 uppercase font-bold">Loyalty Program</p>
+                    <span class="inline-block bg-blue-700 text-white px-4 py-2 rounded text-sm font-bold w-full">Daftar Sekarang</span>
+                </div>
+
+                <div onclick="window.open('(slot-link-zfx)')" class="bg-black p-6 rounded-xl border border-gray-800 text-center card-hover transition">
+                    <h4 class="text-xl font-bold mb-2">ZFX</h4>
+                    <p class="text-xs text-gold mb-4 uppercase font-bold">Competitive Spread</p>
+                    <span class="inline-block bg-blue-700 text-white px-4 py-2 rounded text-sm font-bold w-full">Daftar Sekarang</span>
+                </div>
+                
+                <script>
+                    const moreBrokers = [
+                        { name: "VT Markets", link: "(slot-link)" },
+                        { name: "Vantage", link: "(slot-link)" },
+                        { name: "XM", link: "(slot-link)" }
+                    ];
+                    moreBrokers.forEach(b => {
+                        document.write(`
+                            <div onclick="window.open('${b.link}')" class="bg-black p-6 rounded-xl border border-gray-800 text-center card-hover transition">
+                                <h4 class="text-xl font-bold mb-2">${b.name}</h4>
+                                <p class="text-xs text-gold mb-4 uppercase font-bold">Verified Partner</p>
+                                <span class="inline-block bg-blue-700 text-white px-4 py-2 rounded text-sm font-bold w-full">Daftar Sekarang</span>
+                            </div>
+                        `);
+                    });
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <section id="crypto" class="py-20 bg-black px-6 border-y border-gray-800">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gold">CRYPTO EXCHANGE PARTNER</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6 flex items-center"><i class="fas fa-globe mr-2 text-blue-500"></i> Global Exchange</h3>
+                    <div class="space-y-4">
+                        <div onclick="window.open('(slot-link)')" class="bg-gray-900 p-4 rounded-lg flex justify-between items-center card-hover border border-transparent">
+                            <span>Bitget</span><span class="text-gold text-sm font-bold">Daftar & Benefit <i class="fas fa-external-link-alt ml-1"></i></span>
+                        </div>
+                        <div onclick="window.open('https://www.bmwweb.biz/referral/earn-together/refer2earn-usdc/claim?hl=id&ref=GRO_28502_Y58O1')" class="bg-gray-900 p-4 rounded-lg flex justify-between items-center card-hover border border-transparent">
+                            <span>Binance</span><span class="text-gold text-sm font-bold">Daftar & Benefit <i class="fas fa-external-link-alt ml-1"></i></span>
+                        </div>
+                        <div onclick="window.open('https://www.bybitglobal.com/invite?ref=EX6YKOR')" class="bg-gray-900 p-4 rounded-lg flex justify-between items-center card-hover border border-transparent">
+                            <span>Bybit</span><span class="text-gold text-sm font-bold">Daftar & Benefit <i class="fas fa-external-link-alt ml-1"></i></span>
+                        </div>
+                        <div onclick="window.open('https://promote.mexc.fm/r/joNd1vJV')" class="bg-gray-900 p-4 rounded-lg flex justify-between items-center card-hover border border-transparent">
+                            <span>MEXC</span><span class="text-gold text-sm font-bold">Daftar & Benefit <i class="fas fa-external-link-alt ml-1"></i></span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-2 flex items-center"><i class="fas fa-map-marker-alt mr-2 text-green-500"></i> Local Exchange (Spot Trading)</h3>
+                    <p class="text-xs text-gray-500 mb-6 italic" id="crypto-local-desc text-green-400">Pilihan terbaik untuk pemula yang ingin belajar investasi crypto.</p>
+                    <div class="space-y-4">
+                        <div onclick="window.open('https://reku.id/ref/adealwi-fx')" class="bg-gray-900 p-4 rounded-lg flex justify-between items-center card-hover border border-transparent">
+                            <span>Reku</span><span class="text-gold text-sm font-bold">Daftar Sekarang <i class="fas fa-external-link-alt ml-1"></i></span>
+                        </div>
+                        <div onclick="window.open('https://www.tokocrypto.com/app?scope=register&ref=A34C4U32')" class="bg-gray-900 p-4 rounded-lg flex justify-between items-center card-hover border border-transparent">
+                            <span>TokoCrypto</span><span class="text-gold text-sm font-bold">Daftar Sekarang <i class="fas fa-external-link-alt ml-1"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefit" class="py-20 bg-gray-900 px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gold" id="title-benefit">EXCLUSIVE MEMBER BENEFITS</h2>
+            <p class="text-center text-gray-400 mb-12 italic text-sm">Visual Preview: BlockVesting Discord Server Ecosystem</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-center font-bold mb-4 text-blue-400"><i class="fab fa-discord"></i> Forex Elite Server</h3>
+                    <div class="discord-mockup h-80">
+                        <div class="discord-sidebar">
+                            <p class="text-[10px] uppercase text-gray-500 font-bold mb-3">Channels</p>
+                            <div class="channel-item channel-active"><i class="fas fa-hashtag"></i> signal-daily</div>
+                            <div class="channel-item"><i class="fas fa-hashtag"></i> deep-research</div>
+                            <div class="channel-item"><i class="fas fa-hashtag"></i> market-news</div>
+                            <div class="channel-item"><i class="fas fa-hashtag"></i> macro-analysis</div>
+                            <div class="channel-item"><i class="fas fa-video"></i> live-trading-room</div>
+                        </div>
+                        <div class="p-4 flex-1">
+                            <div class="flex items-center space-x-2 mb-4 border-b border-gray-700 pb-2 text-sm text-gray-300">
+                                <span class="bg-green-500 w-2 h-2 rounded-full"></span> <span>Admin Alwi: New Gold Signal Posted!</span>
+                            </div>
+                            <p class="text-xs text-gray-400 italic">Benefit member forex meliputi mentoring 1-on-1 dan sesi analisa teknikal mendalam setiap hari.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-center font-bold mb-4 text-green-400"><i class="fab fa-discord"></i> Crypto Contrarian Server</h3>
+                    <div class="discord-mockup h-80">
+                        <div class="discord-sidebar">
+                            <p class="text-[10px] uppercase text-blue-400 font-bold mb-2">The Contrarian (Role)</p>
+                            <div class="channel-item"><i class="fas fa-hashtag"></i> daily-trade</div>
+                            <div class="channel-item"><i class="fas fa-hashtag"></i> prime-spot</div>
+                            <div class="channel-item"><i class="fas fa-hashtag"></i> bitcoin-research</div>
+                            <p class="text-[10px] uppercase text-gray-500 font-bold mt-4 mb-2">Public Space</p>
+                            <div class="channel-item"><i class="fas fa-hashtag"></i> news-update</div>
+                            <div class="channel-item"><i class="fas fa-hashtag"></i> free-research</div>
+                        </div>
+                        <div class="p-4 flex-1">
+                            <div class="flex items-center space-x-2 mb-4 border-b border-gray-700 pb-2 text-sm text-gray-300">
+                                <span class="bg-blue-400 w-2 h-2 rounded-full"></span> <span>Prime Skill Academy is LIVE</span>
+                            </div>
+                            <p class="text-xs text-gray-400 italic">Akses khusus Prime Spot, Bitcoin Research, E-book Trading, dan Market Metrics untuk Role Contrarian.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="leaderboard" class="py-16 bg-black border-y border-gold/30">
+        <h2 class="text-2xl font-bold text-center mb-8 text-gold uppercase tracking-widest">Payout Leaderboard</h2>
+        <div class="overflow-hidden bg-gray-900 py-4">
+            <div class="animate-scroll flex space-x-16 text-xl font-mono">
+                <span>🥇 USER_67** <span class="text-green-500">$12,400</span></span>
+                <span>🥈 TRADER_X** <span class="text-green-500">$8,920</span></span>
+                <span>🥉 PROFIT_MAKER** <span class="text-green-500">$5,100</span></span>
+                <span>4th ALWI_FX** <span class="text-green-500">$3,450</span></span>
+                <span>5th CRYPTO_WHALE** <span class="text-green-500">$2,100</span></span>
+                <span>🥇 USER_67** <span class="text-green-500">$12,400</span></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="py-20 bg-gray-900 px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gold">TRADING CALCULATORS</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-black p-6 rounded-lg text-center border border-gray-800 hover:border-gold transition cursor-pointer">
+                    <i class="fas fa-calculator text-2xl text-gold mb-2"></i>
+                    <p class="text-sm font-bold">Lot Size</p>
+                </div>
+                <div class="bg-black p-6 rounded-lg text-center border border-gray-800 hover:border-gold transition cursor-pointer">
+                    <i class="fas fa-shield-alt text-2xl text-gold mb-2"></i>
+                    <p class="text-sm font-bold">Risk/Reward</p>
+                </div>
+                <div class="bg-black p-6 rounded-lg text-center border border-gray-800 hover:border-gold transition cursor-pointer">
+                    <i class="fas fa-coins text-2xl text-gold mb-2"></i>
+                    <p class="text-sm font-bold">Pip Value</p>
+                </div>
+                <div class="bg-black p-6 rounded-lg text-center border border-gray-800 hover:border-gold transition cursor-pointer">
+                    <i class="fas fa-balance-scale text-2xl text-gold mb-2"></i>
+                    <p class="text-sm font-bold">Margin</p>
+                </div>
+            </div>
+            <p class="text-center text-xs text-gray-500 mt-6">*Widget bertenaga JavaScript untuk perhitungan presisi.</p>
+        </div>
+    </section>
+
+    <footer class="bg-black pt-16 pb-8 border-t border-gray-800 px-6">
+        <div class="container mx-auto text-center">
+            <div class="text-2xl font-bold text-gold mb-4">BlockVesting Payout</div>
+            <p class="text-gray-500 text-[10px] max-w-2xl mx-auto leading-relaxed uppercase tracking-tighter mb-8" id="disclaimer">
+                BlockVesting Payout bukan broker atau exchange. Kami adalah platform rebate dan edukasi. Perdagangan aset finansial memiliki risiko tinggi. Segala risiko trading ditanggung masing-masing pengguna secara mandiri.
+            </p>
+            <p class="text-gray-600 text-xs uppercase font-bold">&copy; 2026 BlockVesting Payout | Built for Professionals</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6283898770368" target="_blank" class="btn-whatsapp bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full shadow-lg flex items-center space-x-2 transition transform hover:scale-105">
+        <i class="fab fa-whatsapp text-2xl"></i>
+        <span class="font-bold">Chat CS BlockVesting</span>
+    </a>
+
+    <script>
+        const translations = {
+            id: {
+                "nav-home": "Home", "nav-forex": "Broker Forex", "nav-crypto": "Crypto Exchange",
+                "nav-benefit": "Benefit Member", "nav-leader": "Leaderboard", "nav-tools": "Tools",
+                "hero-title": "Trading Lebih Untung – <span class='text-gold'>Rebate Hingga 90%</span>",
+                "hero-desc": "Platform rebate forex & crypto terpercaya dengan sistem payout otomatis dan komunitas edukasi eksklusif.",
+                "btn-start": "Mulai Sekarang",
+                "title-forex": "BROKER FOREX PARTNER",
+                "title-benefit": "BENEFIT EKSKLUSIF MEMBER",
+                "disclaimer": "BlockVesting Payout bukan broker atau exchange. Kami adalah platform rebate dan edukasi. Risiko trading ditanggung masing-masing pengguna."
+            },
+            en: {
+                "nav-home": "Home", "nav-forex": "Forex Brokers", "nav-crypto": "Crypto Exchange",
+                "nav-benefit": "Member Benefits", "nav-leader": "Leaderboard", "nav-tools": "Trading Tools",
+                "hero-title": "Trade More Profitable – <span class='text-gold'>Rebate Up To 90%</span>",
+                "hero-desc": "Trusted forex & crypto rebate platform with automated payout systems and exclusive education community.",
+                "btn-start": "Get Started Now",
+                "title-forex": "PARTNER FOREX BROKERS",
+                "title-benefit": "EXCLUSIVE MEMBER BENEFITS",
+                "disclaimer": "BlockVesting Payout is not a broker or exchange. We are a rebate and education platform. Trading involves significant risk. All risks are borne by the user."
+            }
+        };
+
+        function switchLang(lang) {
+            document.querySelectorAll('[class*="nav-"]').forEach(el => {
+                const key = Array.from(el.classList).find(c => c.startsWith('nav-'));
+                el.innerText = translations[lang][key];
+            });
+            document.getElementById('hero-title').innerHTML = translations[lang]['hero-title'];
+            document.getElementById('hero-desc').innerText = translations[lang]['hero-desc'];
+            document.getElementById('btn-start').innerText = translations[lang]['btn-start'];
+            document.getElementById('title-forex').innerText = translations[lang]['title-forex'];
+            document.getElementById('title-benefit').innerText = translations[lang]['title-benefit'];
+            document.getElementById('disclaimer').innerText = translations[lang]['disclaimer'];
+        }
+    </script>
+
+</body>
+</html>
